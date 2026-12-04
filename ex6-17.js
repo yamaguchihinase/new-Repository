@@ -9,3 +9,4 @@ if(cnt17 < 11){ //現在より1文字多く切り出して表示
   document.timer17.moji17.value = "";}
   //setTimeout()を含む関数を呼び出す
   setTimeout("hyoji17()",1000);}
+
